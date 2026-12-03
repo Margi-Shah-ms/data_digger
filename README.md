@@ -1,4 +1,4 @@
- video link: https://drive.google.com/file/d/1lvXxLDhA38hb7v3S8kfaXFPVxGXzRXyz/view?usp=sharing
+ video link: https://drive.google.com/file/d/1MgjTIBXSNxa2blQzzLssqIb0AhO3HF0-/view?usp=sharing
 # DataDigger — E-Commerce SQL Database Project
 
 ## 📌 Project Overview
